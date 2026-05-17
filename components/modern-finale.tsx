@@ -1,6 +1,6 @@
 "use client"
 
-import { FINALE_MESSAGE, FINALE_SUBTITLE } from "@/lib/fotos"
+import { FINALE_MESSAGE } from "@/lib/fotos"
 import { Playfair_Display, DM_Sans } from "next/font/google"
 
 const playfair = Playfair_Display({
@@ -33,9 +33,6 @@ export function ModernFinale({ visible }: ModernFinaleProps) {
 			>
 				{FINALE_MESSAGE}
 			</h2>
-			<p className="mx-auto mt-8 max-w-md text-base font-normal leading-relaxed text-stone-500 md:text-lg">
-				{FINALE_SUBTITLE}
-			</p>
 		</div>
 	)
 }

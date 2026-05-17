@@ -69,7 +69,7 @@ function ScrollFoto({ src, index, isLast, isModern }: ScrollFotoProps) {
 				>
 					<Image
 						src={src}
-						alt={isLast ? "La nostra chiqueta" : `Recuerdo ${index + 1}`}
+						alt={isLast ? "Recuerdo final" : `Recuerdo ${index + 1}`}
 						width={800}
 						height={600}
 						className={`h-auto w-full object-contain transition-all duration-[1400ms] ${

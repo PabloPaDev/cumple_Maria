@@ -11,6 +11,3 @@ export const FOTOS = [
 export type FotoSrc = (typeof FOTOS)[number]
 
 export const FINALE_MESSAGE = "feliços 30"
-
-export const FINALE_SUBTITLE =
-	"Sempre seràs la nostra chiqueta"
